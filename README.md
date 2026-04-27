@@ -1,50 +1,44 @@
-# Welcome to your Expo app 👋
+# Controle de Presença em Eventos
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+App mobile para gerenciamento de presença em eventos. Permite registro e login de usuários com autenticação local, listagem de eventos consumida via API REST e confirmação de presença. Construído com React Native e Expo.
 
-## Get started
+## 📋 Pré-requisitos
 
-1. Install dependencies
+Antes de começar, você precisa ter instalado:
 
-   ```bash
-   npm install
-   ```
+- [Node.js](https://nodejs.org/)
+- [Expo Go](https://expo.dev/go) no seu celular **ou** um emulador Android/iOS
 
-2. Start the app
+## 🚀 Como rodar o projeto
 
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
+Clone o repositório:
 ```bash
-npm run reset-project
+git clone https://github.com/seu-usuario/ControleDePresencaEmEventos.git](https://github.com/GustavoCJesu/ControleDePresencaEmEventos.git)
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Acesse a pasta do projeto:
+```bash
+cd ControleDePresencaEmEventos
+```
 
-## Learn more
+Instale as dependências:
+```bash
+npm install
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+Inicie o projeto:
+```bash
+npx expo start
+```
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+Após isso, escaneie o QR Code com o aplicativo Expo Go ou pressione `a` para abrir no emulador Android, `i` para iOS.
 
-## Join the community
+## 🛠️ Tecnologias
 
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- [React Native](https://reactnative.dev/)
+- [Expo](https://expo.dev/)
+- [Expo Router](https://expo.github.io/router)
+- [AsyncStorage](https://react-native-async-storage.github.io/async-storage/)
+- [React Navigation](https://reactnavigation.org/)
+- [react-native-qrcode-svg](https://github.com/awesomejerry/react-native-qrcode-svg)
+- [@expo/vector-icons](https://docs.expo.dev/guides/icons/)
